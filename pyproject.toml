@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qa-site"
+version = "0.1.0"
+description = "Static Q&A site generator: questions → LLM → validated JSON → HTML pages"
+requires-python = ">= 3.10"
+dependencies = [
+    "openai>=1.30",
+    "python-dotenv>=1.0",
+    "markdown>=3.5",
+    "pydantic>=2.0",
+    "jinja2>=3.1",
+    "playwright>=1.40",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+build-qa-site = "scripts.build_site:main"
+run-qa-pipeline = "scripts.run_pipeline:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*", "scripts*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

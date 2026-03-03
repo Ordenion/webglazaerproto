@@ -1,0 +1,4 @@
+Business topic: {{topic}}
+Number of questions: {{num_queries}}
+
+Return the JSON.

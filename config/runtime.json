@@ -1,0 +1,13 @@
+{
+  "provider": "openai",
+  "model": "gpt-4o",
+  "temperature": 0.4,
+  "max_output_tokens": 1024,
+  "prompt_pack": "qa_short_v1",
+  "output_dir": "outputs",
+  "cache_dir": "cache",
+  "date_format": "%Y-%m-%d",
+  "run_id_prefix": "run",
+  "num_queries": 15,
+  "data_dir": "data"
+}
